@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>OppgaverUke11-2025</title>
+</head>
+<body>
+
+    <h1>Oppgaver uke 2 - Javascript 1</h1>
+    <div class="container">
+        <h2>Oppgave 1: Endre bakgrunnsfarge</h2>
+        <div id="text">Klikk knappen for å endre bakgrunnsfargen</div>
+        <button onclick="changeColor()">Endre farge</button>
+
+        <h2>Oppgave 2: Endre tekst og størrelse</h2>
+        <p Class="paragraph">Opprinnelig tekst</p>
+        <p id="haha">My name is Wenie de Pooh</p>
+        <button onclick="modifyParagraph()">Endre tekst</button>
+
+        <h2>Oppgave 3: To-do liste</h2>
+        <select id="wordList">
+            <option value="Kjøpe melk">Kjøpe melk</option>
+            <option value="Lese bok">Lese bok</option>
+            <option value="Gjøre lekser">Gjøre lekser</option>
+        </select>
+        <button onclick="addToDo()">Legg til</button>
+        <ul id="todoList"></ul>
+
+        <h2>Oppgave 4: Kalender</h2>
+        <div class="calendar">
+            <div class="day" id="day1" onclick="addEvent('day1')">1</div>
+            <div class="day" id="day2" onclick="addEvent('day2')">2</div>
+            <div class="day" id="day3" onclick="addEvent('day3')">3</div>
+            <div class="day" id="day4" onclick="addEvent('day4')">4</div>
+            <div class="day" id="day5" onclick="addEvent('day5')">5</div>
+            <div class="day" id="day6" onclick="addEvent('day6')">6</div>
+            <div class="day" id="day7" onclick="addEvent('day7')">7</div>
+        </div>
+        <h2>Oppgave 5: Dynamisk Tema-veksler</h2>
+        <p>Lag en funksjon som bytter mellom et lyst og et mørkt tema når en knapp trykkes.
+            bruk gjerne <strong>document.body.classList.toggle()</strong>  for å bytte mellom klasser.
+            Opprett CSS-klasser for light-mode og dark-mode.
+            Koden nedenfor kan hjelpe deg til å løse oppgaven <i class="fa-solid fa-face-laugh-wink"></i>
+        </p>
+        <img src="img/oppage5.PNG" alt="">
+        <br>
+        <img src="img/oppgave5.PNG" alt="">
+        <br>
+        <img src="img/kodeoppgave5.PNG" alt="">
+        <div class="container">
+            <h1>Tema-veksler</h1>
+            <p>Trykk på knappen for å bytte mellon lys og mørk modus.</p>
+            <button id="themeToggle">Bytt Tema</button>
+        </div>
+
+        <h2>Oppgave 6 - Live Tekstredigerer</h2>
+        <p>Lag et tekstfelt der brukeren kan skrive inn tekst, og formater teksten dynamisk mens de skriver. Brukere skal kunne endre skriftstørrelse, farge og skrifttype.
+            Bruk gjerne oninput-eventet for å lytte til tekstfeltendringer og querySelector() for å hente verdier fra dropdown-menyer.
+             <textarea id="liveInput" placeholder="Skriv her..."></textarea>
+ 
+  <div class="controls">
+    <label>Font size:
+      <select id="fontSize">
+        <option value="16px">16px</option>
+        <option value="20px">20px</option>
+        <option value="24px">24px</option>
+      </select>
+    </label>
+ 
+    <label>Color:
+      <select id="fontColor">
+        <option value="black">Black</option>
+        <option value="red">Red</option>
+        <option value="blue">Blue</option>
+      </select>
+    </label>
+ 
+    <label>Font:
+      <select id="fontFamily">
+        <option value="Arial, sans-serif">Arial</option>
+        <option value="Courier New, monospace">Courier New</option>
+      </select>
+    </label>
+  </div>
+ 
+  <div id="preview" class="preview-box">Din tekst vil stå her.</div>
+  <script src="script.js"></script>
+        </p>
+        <h2>Oppgave 7 - Interaktivt Bildegalleri</h2>
+        <p>Lag et bildegalleri der bildene zoomes inn når man holder musepekeren over dem, og zoomes ut når pekeren fjernes. Bruk gjerne Bruk mouseover og mouseout for å justere transform: scale(1.2).
+            Bruk getElementsByClassName() eller querySelectorAll() for å velge flere bilder.
+            <div class="gallery">
+<img class="zoom-img" src="https://i.pinimg.com/736x/b4/2c/a3/b42ca32f741a39e8c8db1ff50ff2e4fd.jpg" alt="">
+<img class="zoom-img" src="https://i.etsystatic.com/45031373/r/il/b08b00/5113821445/il_fullxfull.5113821445_tr6z.jpg" alt="">
+<img class="zoom-img" src="https://wallpapers.com/images/hd/scaramouche-9axqm7z2agj9y1u0.jpg" alt="">
+</div>
+        </p>
+        <h2>Oppgave 8 - Dra-og-slipp Elementer</h2>
+        <p>Lag en funksjonalitet der brukeren kan dra og slippe bokser på skjermen. Bruk gjerne Bruk dragstart, dragover og drop eventer. Bruk getElementById() for å endre position til boksen som dras.</p>
+
+
+   
+
+
+    </div>
+
+    <script src="index.js"></script>
+
+
+
+
+    
+</body>
+</html>
